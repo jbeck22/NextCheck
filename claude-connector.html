@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NextCheck Connector for Claude: Ask About Your Bills</title>
+  <meta name="description" content="Connect NextCheck to Claude and ask what's due this week or what's left after payday. Free, read-only, two tools. Setup, what it can read, and how to disconnect." />
+  <link rel="canonical" href="https://nextcheck.net/claude-connector.html" />
+  <meta name="theme-color" content="#2E70ED" />
+  <meta name="apple-itunes-app" content="app-id=6790636357" />
+  <link rel="icon" type="image/png" href="/assets/logo.png" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="NextCheck" />
+  <meta property="og:title" content="NextCheck connector for Claude" />
+  <meta property="og:description" content="Ask Claude what bills are due this week or what's left after this paycheck. Free for every NextCheck user, read-only." />
+  <meta property="og:url" content="https://nextcheck.net/claude-connector.html" />
+  <meta property="og:image" content="https://nextcheck.net/assets/og-card.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="stylesheet" href="/assets/style.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "name": "Connect NextCheck to Claude",
+    "description": "Add the free, read-only NextCheck connector to Claude so you can ask about your bills and pay cycles.",
+    "step": [
+      { "@type": "HowToStep", "name": "Add a custom connector", "text": "In Claude, open Settings, then Connectors, then Add custom connector, and paste https://mcp.nextcheck.net/mcp" },
+      { "@type": "HowToStep", "name": "Sign in", "text": "Sign in with the same Google, Apple or email login you use in NextCheck and approve read-only access." },
+      { "@type": "HowToStep", "name": "Ask", "text": "Ask Claude questions like: What bills are due this week? How much is left after this paycheck?" }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <header class="wrap site-header">
+    <a class="brand" href="/">
+      <img src="assets/logo.png" alt="" />
+      NextCheck
+    </a>
+    <nav class="site-nav">
+      <a href="/#features">Features</a>
+      <a href="/#pricing">Pricing</a>
+      <a class="nav-cta" href="https://apps.apple.com/app/nextcheck-budget-by-paycheck/id6790636357">Get the app</a>
+    </nav>
+  </header>
+
+  <main class="page">
+    <h1>Ask Claude about your bills</h1>
+    <p>The NextCheck connector lets Claude read your NextCheck bills and pay cycles, so you can ask in plain words: "What's due this week?", "How much is left after this paycheck?", "Which bills are on autopay?" It's free for every NextCheck user, with no Pro needed, and it's read-only.</p>
+
+    <h2>Set it up (about a minute)</h2>
+    <ol>
+      <li>You need a NextCheck account with your pay schedule and bills set up. <a href="https://apps.apple.com/app/nextcheck-budget-by-paycheck/id6790636357">Get the app</a> or use the <a href="https://nextcheck-78896.web.app">web app</a>.</li>
+      <li>In Claude, open <strong>Settings → Connectors → Add custom connector</strong>.</li>
+      <li>Paste this URL: <code style="user-select: all;">https://mcp.nextcheck.net/mcp</code></li>
+      <li>Sign in with the same Google, Apple, or email login you use in NextCheck, and approve read-only access.</li>
+      <li>Ask a question. Claude decides when to use the connector.</li>
+    </ol>
+    <p>Custom connectors are a Claude feature, so what's available depends on your Claude plan and app. The NextCheck side is free.</p>
+
+    <h2>What Claude can read</h2>
+    <p>The connector has two tools, and both are read-only:</p>
+    <ul>
+      <li><strong>List bills</strong>: each recurring bill's name, amount and due day, plus its autopay, split-across-paychecks and active-months settings.</li>
+      <li><strong>Pay cycle summary</strong>: for the current cycle (or a date you ask about), the paycheck amount, every bill due before the next payday with its status (cleared, pending, unpaid or skipped), one-off bills, extra deposits, and how much is left after bills.</li>
+    </ul>
+    <p>It does not read credit cards or savings, and it has no tools that add, change, or delete anything.</p>
+
+    <h2>Privacy</h2>
+    <p>To keep you connected, the connector stores an encrypted sign-in token. It doesn't keep a copy of your budget data: it reads from your NextCheck account each time Claude asks. What Claude does with the answers is covered by Anthropic's privacy policy. Full details are in the <a href="privacy-policy.html">NextCheck privacy policy</a> under "Connecting an AI assistant".</p>
+
+    <h2>Disconnect</h2>
+    <p>Remove the connector any time from Claude's connector settings. Deleting your NextCheck account (Settings → Delete Account in the app) also ends access.</p>
+
+    <h2>Questions or problems</h2>
+    <p>Email <strong>jeramey.beck@gmail.com</strong>. Include what you asked Claude and what you expected.</p>
+
+    <p style="margin-top: 40px;">
+      <a class="app-store-badge" href="https://apps.apple.com/app/nextcheck-budget-by-paycheck/id6790636357">
+        <img src="https://toolbox.marketingtools.apple.com/api/badges/download-on-the-app-store/black/en-us" alt="Download on the App Store" width="150" height="50" loading="lazy" />
+      </a>
+    </p>
+  </main>
+
+  <footer class="wrap site-footer">
+    <span>© 2026 Jeramey Beck</span>
+    <div>
+      <a href="/">Home</a>
+      <a href="privacy-policy.html">Privacy Policy</a>
+      <a href="https://nextcheck-78896.web.app">Web App</a>
+    </div>
+  </footer>
+
+</body>
+</html>
