@@ -337,3 +337,67 @@ h2 {
     display: none;
   }
 }
+
+/* App Store badge (official Apple artwork, linked from Apple's marketing tools) */
+.app-store-badge {
+  display: inline-flex;
+  align-items: center;
+}
+.app-store-badge img {
+  height: 50px;
+  width: auto;
+}
+.hero-note {
+  font-size: 14px !important;
+  opacity: 0.85;
+  margin: -36px 0 56px !important;
+}
+
+/* FAQ */
+.faq details {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 16px 20px;
+  margin-bottom: 12px;
+  background: var(--bg-soft);
+}
+.faq summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+.faq details p {
+  margin: 12px 0 0;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+/* Long-form content pages (connector, Spanish) */
+.page {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 48px 24px 80px;
+}
+.page h1 {
+  font-size: 34px;
+  line-height: 1.15;
+  margin: 0 0 12px;
+}
+.page h2 {
+  font-size: 22px;
+  margin-top: 40px;
+}
+.page p,
+.page li {
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
+.page code {
+  word-break: break-all;
+}
+
+@media (max-width: 760px) {
+  .site-header {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+}

@@ -3,42 +3,122 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>NextCheck — Budget by paycheck, not month</title>
-  <meta name="description" content="NextCheck plans your bills around your actual pay schedule. Free core app, Pro adds credit cards, savings, and trends. iPhone, iPad, and web." />
+  <title>NextCheck: Paycheck Budget App &amp; Bill Tracker for iPhone</title>
+  <meta name="description" content="Budget by paycheck, not by month. NextCheck plans your bills around each payday (weekly, biweekly, twice a month or monthly) with no bank login. Free on iPhone, iPad and the web." />
   <link rel="canonical" href="https://nextcheck.net/" />
+  <link rel="alternate" hreflang="en" href="https://nextcheck.net/" />
+  <link rel="alternate" hreflang="es" href="https://nextcheck.net/es/" />
+  <link rel="alternate" hreflang="x-default" href="https://nextcheck.net/" />
   <meta name="theme-color" content="#2E70ED" />
+  <!-- Safari Smart App Banner: shows "Open"/"Get" for NextCheck on iPhone and iPad -->
+  <meta name="apple-itunes-app" content="app-id=6790636357" />
   <link rel="icon" type="image/png" href="/assets/logo.png" />
+  <link rel="apple-touch-icon" href="/assets/logo.png" />
   <!-- Open Graph -->
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="NextCheck" />
-  <meta property="og:title" content="NextCheck — Budget by paycheck, not month" />
-  <meta property="og:description" content="NextCheck plans your bills around your actual pay schedule. Free core app, Pro adds credit cards, savings, and trends. iPhone, iPad, and web." />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="es_MX" />
+  <meta property="og:title" content="NextCheck: budget by paycheck, not month" />
+  <meta property="og:description" content="Plan your bills around each payday and see what's left before the next one. No bank login. Free on iPhone, iPad and the web." />
   <meta property="og:url" content="https://nextcheck.net/" />
   <meta property="og:image" content="https://nextcheck.net/assets/og-card.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="NextCheck — Budget by paycheck, not month." />
+  <meta property="og:image:alt" content="NextCheck: Budget by paycheck, not month." />
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="NextCheck — Budget by paycheck, not month" />
-  <meta name="twitter:description" content="NextCheck plans your bills around your actual pay schedule. Free core app, Pro adds credit cards, savings, and trends." />
+  <meta name="twitter:title" content="NextCheck: budget by paycheck, not month" />
+  <meta name="twitter:description" content="Plan your bills around each payday and see what's left before the next one. No bank login. Free on iPhone, iPad and the web." />
   <meta name="twitter:image" content="https://nextcheck.net/assets/og-card.png" />
-  <meta name="twitter:image:alt" content="NextCheck — Budget by paycheck, not month." />
+  <meta name="twitter:image:alt" content="NextCheck: Budget by paycheck, not month." />
   <link rel="stylesheet" href="/assets/style.css" />
+  <!-- Structured data. No aggregateRating on purpose: only add it once the App Store shows a meaningful number of real ratings, and copy the real figures. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "MobileApplication",
+        "@id": "https://nextcheck.net/#app",
+        "name": "NextCheck: Budget by Paycheck",
+        "alternateName": "NextCheck",
+        "description": "A paycheck-cycle budgeting app: plan your bills around each payday instead of the calendar month, with no bank connection.",
+        "url": "https://nextcheck.net/",
+        "downloadUrl": "https://apps.apple.com/app/nextcheck-budget-by-paycheck/id6790636357",
+        "installUrl": "https://apps.apple.com/app/nextcheck-budget-by-paycheck/id6790636357",
+        "applicationCategory": "FinanceApplication",
+        "operatingSystem": "iOS 17.0 or later, iPadOS 17.0 or later",
+        "image": "https://nextcheck.net/assets/og-card.png",
+        "screenshot": "https://nextcheck.net/assets/screenshots/hero-paycycle.png",
+        "inLanguage": "en",
+        "author": { "@type": "Person", "name": "Jeramey Beck" },
+        "offers": [
+          { "@type": "Offer", "name": "Free", "price": "0", "priceCurrency": "USD" },
+          { "@type": "Offer", "name": "NextCheck Pro (monthly)", "price": "1.99", "priceCurrency": "USD" },
+          { "@type": "Offer", "name": "NextCheck Pro (yearly)", "price": "14.99", "priceCurrency": "USD" }
+        ]
+      },
+      {
+        "@type": "WebApplication",
+        "@id": "https://nextcheck.net/#webapp",
+        "name": "NextCheck web app",
+        "url": "https://nextcheck-78896.web.app",
+        "applicationCategory": "FinanceApplication",
+        "operatingSystem": "Any modern web browser",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://nextcheck.net/#website",
+        "url": "https://nextcheck.net/",
+        "name": "NextCheck",
+        "inLanguage": ["en", "es"]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://nextcheck.net/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What does budgeting by paycheck mean?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Instead of one monthly budget, each payday gets its own plan: the bills due before your next paycheck, which ones are paid, and what's left to spend. NextCheck does the date math for weekly, every-two-weeks, twice-a-month and monthly pay schedules." }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I have to connect my bank account?",
+            "acceptedAnswer": { "@type": "Answer", "text": "No. NextCheck never asks for a bank login. You enter your bills and paycheck amounts once, and mark bills paid as you pay them." }
+          },
+          {
+            "@type": "Question",
+            "name": "Is NextCheck free?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes. The paycheck planner, bills, history, the web app and the Claude connector are free. The free iPhone and iPad app shows one small non-personalized banner ad. NextCheck Pro ($1.99/month or $14.99/year) adds credit card tracking, savings projections and trends in the iPhone and iPad app, and removes the ad." }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I ask Claude about my bills?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes, free for every NextCheck user. Add a custom connector in Claude with https://mcp.nextcheck.net/mcp, sign in with your NextCheck account and approve read-only access. Claude can then read your bills and pay cycles to answer questions like what's due this week. It cannot change anything." }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
 
   <header class="wrap site-header">
-    <a class="brand" href="index.html">
+    <a class="brand" href="/">
       <img src="assets/logo.png" alt="" />
       NextCheck
     </a>
     <nav class="site-nav">
       <a href="#features">Features</a>
-      <a href="#ai">Ask your AI</a>
+      <a href="claude-connector.html">Ask Claude</a>
       <a href="#pricing">Pricing</a>
-      <a href="#support">Support</a>
-      <a class="nav-cta" href="https://nextcheck-78896.web.app">Log In</a>
+      <a href="#faq">FAQ</a>
+      <a href="/es/" hreflang="es" lang="es">Español</a>
+      <a class="nav-cta" href="https://apps.apple.com/app/nextcheck-budget-by-paycheck/id6790636357">Get the app</a>
     </nav>
   </header>
 
@@ -46,88 +126,91 @@
     <div class="wrap hero-inner">
       <div>
         <h1>Budget by paycheck, not month.</h1>
-        <p>Most budget apps assume your money arrives once a month. Your paycheck doesn't. NextCheck plans every pay cycle around your real bills — what's covered, what's cleared, and exactly what's left.</p>
+        <p>Most budget apps assume your money arrives once a month. Your paycheck doesn't. NextCheck gives every payday its own plan: which bills this check covers, what's cleared, and exactly what's left before the next one. No bank login.</p>
         <div class="hero-ctas">
-          <a class="btn btn-primary" href="https://nextcheck-78896.web.app">Sign Up — it's free</a>
-          <a class="btn btn-ghost" href="https://nextcheck-78896.web.app">Log In</a>
-          <a class="btn btn-ghost" href="https://apps.apple.com/app/nextcheck-budget-by-paycheck/id6790636357">Download on the App Store</a>
+          <a class="app-store-badge" href="https://apps.apple.com/app/nextcheck-budget-by-paycheck/id6790636357">
+            <img src="https://toolbox.marketingtools.apple.com/api/badges/download-on-the-app-store/black/en-us" alt="Download on the App Store" width="150" height="50" />
+          </a>
+          <a class="btn btn-ghost" href="https://nextcheck-78896.web.app">Or use it free on the web</a>
         </div>
+        <p class="hero-note">Free for iPhone, iPad and the web. Works with weekly, biweekly, twice-a-month and monthly pay.</p>
       </div>
       <div class="hero-shot">
-        <img src="assets/screenshots/hero-paycycle.png" alt="NextCheck Pay Cycle screen showing left in account, bills due this cycle, and deposits" />
+        <img src="assets/screenshots/hero-paycycle.png" alt="NextCheck Pay Cycle screen showing what's left to spend this pay cycle, the bills due before the next payday, and deposits" />
       </div>
     </div>
   </section>
 
   <section id="features" class="wrap">
-    <h2>Everything your paycheck needs to cover</h2>
-    <p class="section-lede">Built around your real pay schedule, not a calendar month.</p>
+    <h2>Everything this paycheck needs to cover</h2>
+    <p class="section-lede">Built for people paid every week, every two weeks or twice a month, who want to know what's left before the next check, not at the end of the month.</p>
 
     <div class="feature-grid">
       <div class="feature-card">
-        <span class="icon">📅</span>
+        <span class="icon" aria-hidden="true">📅</span>
         <h3>Plan every paycheck</h3>
-        <p>See exactly which bills each check needs to cover, track unpaid / pending / cleared, and know your true balance after everything lands.</p>
+        <p>See what's available to spend and how many days until payday. Every bill due before your next check is in one list: tap to mark it pending or cleared, skip it for a cycle, or split it across the month's paychecks.</p>
       </div>
       <div class="feature-card">
-        <span class="icon">📋</span>
-        <h3>Stay on top of bills</h3>
-        <p>Recurring bills with due days and auto-pay flags, seasonal bills that only appear the months they're active, and one tap to your biller's payment page.</p>
+        <span class="icon" aria-hidden="true">📋</span>
+        <h3>All your bills, one list</h3>
+        <p>Your monthly bill total and what each paycheck needs on average. Bills group by category on their own. Due days, autopay flags, seasonal bills, and one tap to your biller's payment page.</p>
       </div>
       <div class="feature-card">
-        <span class="icon">🔒</span>
-        <h3>Private by design</h3>
-        <p>No bank connections required. Your data is never sold or shared. Face ID app lock and full account deletion, built in.</p>
+        <span class="icon" aria-hidden="true">🗓️</span>
+        <h3>Your pay schedule</h3>
+        <p>Weekly, every two weeks, twice a month on the days you choose, or monthly. If a payday moves for a holiday, add an override and the plan follows it.</p>
+      </div>
+      <div class="feature-card">
+        <span class="icon" aria-hidden="true">🔒</span>
+        <h3>No bank login, ever</h3>
+        <p>You type your bills in once. Your budget data is never sold or shared. Face ID app lock and account deletion are built in. <a href="privacy-policy.html">Privacy policy</a>.</p>
       </div>
       <div class="feature-card pro">
         <span class="pro-badge">PRO</span>
-        <h3>Credit cards & savings</h3>
-        <p>Track every card's balances, charges, and who spent what. Project your savings with automatic per-paycheck contributions.</p>
+        <h3>Credit cards &amp; savings</h3>
+        <p>Every card's balance, charges, payments, and who spent what. Savings with automatic per-paycheck contributions and projections.</p>
       </div>
       <div class="feature-card pro">
         <span class="pro-badge">PRO</span>
-        <h3>Trends</h3>
-        <p>Your whole year of bills at a glance — by month, by bill, or overall.</p>
-      </div>
-      <div class="feature-card">
-        <span class="icon">💻</span>
-        <h3>Use it online too</h3>
-        <p>Manage your bills from any browser on your computer with the NextCheck web app — synced live with the iPhone and iPad app. Just log in, no download required for the free tier.</p>
+        <h3>Trends, and no ads</h3>
+        <p>Your whole year of bills, month by month, per bill or overall. Pro also removes the banner ad from the app.</p>
       </div>
     </div>
 
     <div class="shots" style="margin-top: 48px;">
-      <img src="assets/screenshots/bills.png" alt="Bills list screen" />
-      <img src="assets/screenshots/trends.png" alt="Trends chart screen" />
-      <img src="assets/screenshots/creditcard.png" alt="Credit card detail screen" />
+      <img src="assets/screenshots/bills.png" alt="NextCheck Bills list" loading="lazy" />
+      <img src="assets/screenshots/trends.png" alt="NextCheck Trends chart of bills by month" loading="lazy" />
+      <img src="assets/screenshots/creditcard.png" alt="NextCheck credit card detail with charges by person" loading="lazy" />
     </div>
   </section>
 
   <section id="ai" class="wrap">
-    <h2>New: ask your AI about your budget. Free for everyone.</h2>
-    <p class="section-lede">Connect NextCheck to Claude and just ask: "What bills are due this week?" "How much is left after this paycheck?" Every NextCheck user can use it, free, with no Pro needed.</p>
+    <h2>Ask Claude what's due. Free for everyone.</h2>
+    <p class="section-lede">NextCheck has a free connector for Claude. Ask "What bills are due this week?" or "How much is left after this paycheck?" and Claude answers from your real NextCheck data. Read-only: it can't add, change or delete anything.</p>
     <div class="feature-grid">
       <div class="feature-card">
-        <span class="icon">1️⃣</span>
+        <span class="icon" aria-hidden="true">1️⃣</span>
         <h3>Add the connector</h3>
         <p>In Claude, open <strong>Settings → Connectors → Add custom connector</strong> and paste:<br><code style="user-select: all; word-break: break-all;">https://mcp.nextcheck.net/mcp</code></p>
       </div>
       <div class="feature-card">
-        <span class="icon">2️⃣</span>
+        <span class="icon" aria-hidden="true">2️⃣</span>
         <h3>Sign in to NextCheck</h3>
         <p>Use the same Google, Apple, or email login you use in the app, then allow read-only access.</p>
       </div>
       <div class="feature-card">
-        <span class="icon">3️⃣</span>
+        <span class="icon" aria-hidden="true">3️⃣</span>
         <h3>Ask anything</h3>
-        <p>Your assistant can read your bills and pay cycles to answer questions. It's read-only: it can't add, change, or delete anything. Disconnect any time.</p>
+        <p>Claude can read your bills and pay cycles to answer. Disconnect any time from Claude's connector settings.</p>
       </div>
     </div>
+    <p style="margin-top: 24px;"><a href="claude-connector.html">How the NextCheck connector works, what it can read, and how to remove it →</a></p>
   </section>
 
   <section id="pricing" class="wrap">
     <h2>Simple pricing</h2>
-    <p class="section-lede">The core planner is free, forever. Upgrade when you want the bigger picture.</p>
+    <p class="section-lede">The paycheck planner is free, forever. Upgrade when you want the bigger picture.</p>
 
     <div class="pricing-grid">
       <div class="price-card">
@@ -135,11 +218,11 @@
         <div class="price">$0</div>
         <ul>
           <li>Pay Cycle planning</li>
-          <li>Bills tracking</li>
-          <li>History</li>
-          <li>Settings &amp; Face ID lock</li>
-          <li>Bills on the web</li>
-          <li>Ask your AI (Claude connector)</li>
+          <li>Bills and History</li>
+          <li>Face ID lock</li>
+          <li>The web app</li>
+          <li>Ask Claude (connector)</li>
+          <li>One small banner ad in the iPhone/iPad app (non-personalized)</li>
         </ul>
       </div>
       <div class="price-card highlight">
@@ -151,17 +234,47 @@
           <li>Credit card tracking</li>
           <li>Savings projections</li>
           <li>Trends</li>
+          <li>No ads</li>
         </ul>
+        <p style="margin: 16px 0 0; color: var(--text-secondary); font-size: 13px;">Pro features are in the iPhone and iPad app. Subscribe in the app; it renews automatically until you cancel in your Apple ID settings.</p>
       </div>
     </div>
   </section>
 
   <section id="app-store" class="wrap">
     <h2>Get NextCheck</h2>
-    <p class="section-lede">NextCheck for iPhone and iPad is now on the App Store. Prefer your computer? Use the web app right in your browser — same account, synced live.</p>
-    <div style="display: flex; gap: 12px; flex-wrap: wrap;">
-      <a class="btn btn-primary" style="background: var(--brand-blue); color: white;" href="https://apps.apple.com/app/nextcheck-budget-by-paycheck/id6790636357">Download on the App Store</a>
+    <p class="section-lede">On iPhone and iPad from the App Store. Prefer your computer? Use the web app with the same account, synced both ways.</p>
+    <div class="hero-ctas" style="margin-bottom: 0;">
+      <a class="app-store-badge" href="https://apps.apple.com/app/nextcheck-budget-by-paycheck/id6790636357">
+        <img src="https://toolbox.marketingtools.apple.com/api/badges/download-on-the-app-store/black/en-us" alt="Download on the App Store" width="150" height="50" loading="lazy" />
+      </a>
       <a class="btn" style="background: transparent; border: 1px solid var(--brand-blue); color: var(--brand-blue);" href="https://nextcheck-78896.web.app">Open the web app</a>
+    </div>
+  </section>
+
+  <section id="faq" class="wrap">
+    <h2>Questions</h2>
+    <div class="faq">
+      <details>
+        <summary>What does budgeting by paycheck mean?</summary>
+        <p>Instead of one monthly budget, each payday gets its own plan: the bills due before your next paycheck, which ones are paid, and what's left to spend. NextCheck does the date math for weekly, every-two-weeks, twice-a-month and monthly pay schedules.</p>
+      </details>
+      <details>
+        <summary>Do I have to connect my bank account?</summary>
+        <p>No. NextCheck never asks for a bank login. You enter your bills and paycheck amounts once, and mark bills paid as you pay them.</p>
+      </details>
+      <details>
+        <summary>Is NextCheck free?</summary>
+        <p>Yes. The paycheck planner, bills, history, the web app and the Claude connector are free. The free iPhone and iPad app shows one small non-personalized banner ad. NextCheck Pro ($1.99/month or $14.99/year) adds credit card tracking, savings projections and trends in the iPhone and iPad app, and removes the ad.</p>
+      </details>
+      <details>
+        <summary>Can I ask Claude about my bills?</summary>
+        <p>Yes, free for every NextCheck user. Add a custom connector in Claude with <code>https://mcp.nextcheck.net/mcp</code>, sign in with your NextCheck account and approve read-only access. Claude can then read your bills and pay cycles to answer questions like what's due this week. It cannot change anything. <a href="claude-connector.html">More about the connector</a>.</p>
+      </details>
+      <details>
+        <summary>¿Está en español?</summary>
+        <p>La app está en inglés por ahora. Lee la <a href="/es/" lang="es">página en español</a> para ver qué hace.</p>
+      </details>
     </div>
   </section>
 
@@ -183,7 +296,8 @@
     <span>© 2026 Jeramey Beck</span>
     <div>
       <a href="privacy-policy.html">Privacy Policy</a>
-      <a href="#support">Support</a>
+      <a href="claude-connector.html">Claude connector</a>
+      <a href="/es/" lang="es">Español</a>
       <a href="https://nextcheck-78896.web.app">Web App</a>
     </div>
   </footer>
